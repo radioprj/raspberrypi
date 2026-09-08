@@ -2,14 +2,8 @@ Eksperymentalny obraz hotspota FM  Raspberry PI
 
 **Dostępne obrazy nie są oficjalnymi obrazami FM POLAND. To jest projekt hobbystyczny i rozwija się w autora własnym tempie**
 
-**Obraz przygotowany na bazie Raspberry PI v4**  Obraz na bazie 32 bitowej wersji Raspbian Debian 12 Bookworm powinien działać na wszystkich modelach RPI włącznie z RPI v5. Potwierdzone informacje są że obraz działa na RPI Zero 2W, RPI 3.
+**Obraz przygotowany na bazie Raspberry PI v4** Obraz na bazie 32-bitowej wersji Raspbian Debian 12 Bookworm. Potwierdzone informacje są takie, że obraz działa na RPI Zero 2W, RPI 3B.
 
-Uwaga użytkownicy Pi 5. Aby serial port na GPIO 14 i 15 (ttyAMA0) był dostępny do programowania SA818 dla tej wersji PI należy 
-
-**plik config.txt znajdujący się w /boot//firmware musi zostać zmodyfikowany poprzez usunięcie dtoverlay=disable-bt
-i dodanie dtparam=uart0  (na końcu pliku)**
-
-_Informacja o definicji ttyAMA0 dla PI 5 pochodzi z dokumentacji SHARI_
 
 Obraz o nazwie [hotspotfm-rpi.img.xz](https://github.com/radioprj/raspberrypi/releases/download/v1.0/hotspotfm-rpi.img.xz) nagrać na kartę microSD przy pomocy: https://etcher.balena.io/
 Obraz można też zapisać przy pomocy [Raspbian IMAGER - patrz opis](https://raw.githubusercontent.com/radioprj/opisy/main/Raspberry_IMAGER_hotspotfm.pdf)  ale w wersji 1.9.x (nie używać najnowszej wersji 2.x nie pozwala ustawiać WiFi dla obrazów własnych)
